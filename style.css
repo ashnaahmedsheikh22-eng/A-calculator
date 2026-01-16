@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #0F172A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+    padding: 10px 0px 20px 0px;
+}
+.row{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+.calculator{
+    background: #1E293B;
+    width: 35%;
+    height: 97vh;
+    display: flex;
+    border-radius: 20px;
+    margin-top: 10px;
+    flex-direction: column;
+    align-items: center;
+}
+.column,.column-2{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+.column-2 {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+.column-2 button{
+    width: 70px;
+    border-radius: 40px;
+    height: 70px;
+    color: rgb(0, 0, 0);
+    background-color: orange;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+}
+button{
+    width: 70px;
+    border-radius: 40px;
+    height: 70px;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    background-color:#818181;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+}
+#equal{
+    color: rgb(255, 255, 255);
+}
+#equal:hover{
+    background-color: rgb(151, 151, 151);
+}
+#equal:active{
+    width: 195px;
+    height: 69px;
+}
+.lt:hover{
+    background-color: #16A34A;
+}
+#plus:hover{
+ background-color: #16A34A;
+}
+.container{
+    width: 72%;
+  height: 60px;
+  margin-bottom: 15px;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #334155;
+  color: white;
+}
+.lt{
+    width: 70px;
+    border-radius: 40px;
+    height: 70px;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    color: white;
+    background-color: #22C55E;
+}
+.container input{
+    width: 100%;
+    height: 100%;
+    font-size: 30px;
+    color: aliceblue;
+    border: none;
+    
+    justify-self: end;
+    background:transparent;
+}
+.container input:active,
+.container input:focus{
+    outline: none;
+}
+.column-3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.column-3 button{
+    border-radius: 10px;
+    width: 200px;
+}
+#plus{
+    background-color:#22C55E;
+    color:#FFFFFF;
+}
+#clear{
+    background-color: orange;
+
+}
+#clear:hover{
+    color: #546070;
+}
+#dot:hover{
+    color: #546070;
+}
+#dot:active{
+    background-color: rgb(215, 140, 0);
+    color: white;
+    font-size: 20px;
+}
+#zero:hover{
+    color: #546070;
+}
+#zero:active{
+    background-color: rgb(215, 140, 0);
+    font-size: 20px;
+    color: white;
+}
+#clear:active{
+    background-color: rgb(215, 140, 0);
+    color: white;
+    font-size: 18px;
+}

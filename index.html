@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator">
+    <h1>Calculator</h1>
+    <div class="container">
+        <input type="text" id="input" onkeydown="checkInput(event)">
+    </div>
+    <div class="row">
+        <div class="column-2">
+            <button id="clear">C</button>
+            <div><button id="zero">0</button></div>
+            
+            <div><button id="dot">.</button></div>
+            <div><button id="plus">+</button></div>
+        </div>
+        
+        <div class="column">
+            <div><button id="four">4</button></div>
+            <div><button id="five">5</button></div>
+            <div><button id="six">6</button></div>
+            <div><button class="lt" id="multiply">x</button></div>
+        </div>
+        <div class="column">
+            <div><button id="seven">7</button></div>
+            <div><button id="eight">8</button></div>
+            <div><button id="nine">9</button></div>
+            <div><button class="lt" id="divide">/</button></div>
+        </div>
+        <div class="column">
+            <div><button id="one">1</button></div>
+            <div><button id="two">2</button></div>
+            <div><button id="three">3</button></div>
+            <div><button class="lt" id="minus">-</button></div>
+        </div>
+       
+        <div class="column-3">
+            <div><button id="equal">=</button></div>
+            
+        </div>
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>
